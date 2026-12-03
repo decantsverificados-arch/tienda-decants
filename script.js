@@ -1,4 +1,3 @@
-
 "use strict";
 
 /* =================================
@@ -41,7 +40,7 @@ const perfumes = [
     marca: "Afnan",
     nombre: "9PM",
     imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW3RZnfciMy4bUoJthXlBzZ0oXdEFSHDfkuP6bTSr-yJy1yB1ZXQWKamki&s=10",
-    disponibles: 15
+    disponibles: 0
   },
 
   {
@@ -52,31 +51,31 @@ const perfumes = [
   },
 
   {
-    marca: "Lattafa",
-    nombre: "Eclaire Lattafa",
-    imagen: "https://aspik.mx/cdn/shop/files/lat-4298-eclaire-6.jpg?v=1791793938",
-    disponibles: 13
+    marca: "Le Male",
+    nombre: "Jean Paul Gaultier Le Male Elixir",
+    imagen: "https://www.perfumecenter.com.mx/cdn/shop/files/8435415102353_4.jpg?v=1792565081",
+    disponibles: 10
   },
 
   {
     marca: "Armaf",
     nombre: "Armaf Club de Nuit Intense Man",
     imagen: "https://azaharlenceria.com/files/product_images/2026/07/20/CDN%20INTENSE-1.png",
-    disponibles: 0
+    disponibles: 10
   },
 
   {
     marca: "Lattafa",
     nombre: "Lattafa Rave Pink Women",
     imagen: "https://static2.sabinacdn.com/154414/lattafa-rave-now-for-women-eau-de-parfum.jpg",
-    disponibles: 0
+    disponibles: 10
   },
 
   {
     marca: "Rasasi",
     nombre: "hawas malibu",
     imagen: "https://m.media-amazon.com/images/I/717l45UEDqL.jpg",
-    disponibles: 0
+    disponibles: 10
   }
 
 ];
