@@ -1,6 +1,28 @@
-/* =================================
+
+/* =========================================
+   TADESHOP | IDENTIDAD VISUAL
+   Estética: Minimalista · Elegante · Selecta
+========================================= */
+
+:root {
+  --marfil: #F7F4EF;
+  --blanco: #FFFFFF;
+  --arena: #E9E0D6;
+  --beige: #D6C4B2;
+  --canela: #A17F63;
+  --cafe: #514238;
+  --oscuro: #292522;
+  --gris: #817970;
+  --verde: #587A61;
+  --rojo: #A65C55;
+
+  --borde: #E5DDD4;
+  --sombra: 0 8px 28px rgba(54, 42, 32, .06);
+}
+
+/* =========================================
    CONFIGURACIÓN GENERAL
-================================= */
+========================================= */
 
 * {
   box-sizing: border-box;
@@ -14,29 +36,30 @@ html {
 }
 
 body {
-  background: #eeeae6;
-  color: #252321;
+  background: var(--marfil);
+  color: var(--oscuro);
   font-family: Georgia, serif;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
   color: inherit;
 }
 
-/* =================================
+/* =========================================
    ENCABEZADO
-================================= */
+========================================= */
 
 .header {
   width: 100%;
-  min-height: 90px;
-  padding: 15px 6%;
+  min-height: 88px;
+  padding: 15px 7%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #e8e4e0;
-  border-bottom: 1px solid #c9c1ba;
+  background: rgba(247, 244, 239, .97);
+  border-bottom: 1px solid var(--borde);
 }
 
 .logo-link {
@@ -44,59 +67,62 @@ a {
 }
 
 .logo {
-  font-size: 30px;
+  color: var(--oscuro);
+  font-size: 28px;
   letter-spacing: 7px;
   text-align: center;
 }
 
 .logo small {
   display: block;
-  margin-top: 5px;
-  font: 10px Arial, sans-serif;
+  margin-top: 6px;
+  color: var(--gris);
+  font: 9px Arial, sans-serif;
   letter-spacing: 4px;
 }
 
 nav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 35px;
 }
 
 nav a {
-  font: 11px Arial, sans-serif;
+  color: var(--cafe);
+  font: 10px Arial, sans-serif;
   letter-spacing: 2px;
   text-decoration: none;
   transition: color .3s;
 }
 
 nav a:hover {
-  color: #92775f;
+  color: var(--canela);
 }
 
-/* =================================
+/* =========================================
    PORTADA
-================================= */
+========================================= */
 
 .hero {
   width: 100%;
-  min-height: 480px;
-  padding: 45px 7%;
+  min-height: 490px;
+  padding: 50px 7%;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 45px;
   background: linear-gradient(
     120deg,
-    #cbc4be,
-    #f4f0ec,
-    #cbc4be
+    #EEE6DC,
+    #F7F4EF 55%,
+    #E7DCCF
   );
 }
 
 .carousel {
   width: 100%;
   max-width: 520px;
-  height: 350px;
+  height: 355px;
   margin: auto;
   overflow: hidden;
   position: relative;
@@ -170,40 +196,42 @@ nav a:hover {
 }
 
 .hero-text > small {
-  font: 11px Arial, sans-serif;
+  color: var(--canela);
+  font: 10px Arial, sans-serif;
   letter-spacing: 5px;
 }
 
 .hero h1 {
-  margin: 25px 0;
-  font-size: clamp(45px, 5vw, 75px);
+  margin: 27px 0;
+  color: var(--oscuro);
+  font-size: clamp(45px, 5vw, 72px);
   font-weight: normal;
-  line-height: 1;
+  line-height: 1.08;
 }
 
 .hero p {
-  color: #625b55;
-  font-size: 18px;
+  color: var(--gris);
+  font-size: 17px;
   font-style: italic;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 .hero-promo {
   display: inline-block;
-  margin: 22px 0 10px;
-  padding: 11px 20px;
-  background: #292622;
-  color: white;
-  font: 11px Arial, sans-serif;
+  margin: 25px 0 12px;
+  padding: 12px 20px;
+  background: var(--cafe);
+  color: var(--blanco);
+  font: 10px Arial, sans-serif;
   letter-spacing: 2px;
 }
 
 .button {
   display: table;
-  margin: 15px auto 0;
-  padding: 16px 26px;
-  border: 1px solid #393633;
-  color: #222;
+  margin: 17px auto 0;
+  padding: 16px 27px;
+  border: 1px solid var(--cafe);
+  color: var(--cafe);
   text-decoration: none;
   font: 10px Arial, sans-serif;
   letter-spacing: 2px;
@@ -211,50 +239,52 @@ nav a:hover {
 }
 
 .button:hover {
-  background: #242424;
-  color: white;
+  background: var(--cafe);
+  color: var(--blanco);
 }
 
-/* =================================
+/* =========================================
    ENCABEZADO DE COLECCIÓN
-================================= */
+========================================= */
 
 .heading {
-  padding: 55px 15px 35px;
+  padding: 70px 15px 40px;
   text-align: center;
 }
 
 .section-label {
+  color: var(--canela);
   font: 10px Arial, sans-serif;
   letter-spacing: 4px;
-  color: #82766b;
 }
 
 .heading h2 {
-  margin: 15px 0;
+  margin: 17px 0;
+  color: var(--oscuro);
   font-size: 43px;
   font-weight: normal;
 }
 
 .heading > p {
-  font: 11px Arial, sans-serif;
-  letter-spacing: 3px;
+  color: var(--gris);
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
   line-height: 1.8;
 }
 
 /* DESCUENTO GENERAL */
 
 .discount-banner {
-  width: min(360px, 100%);
-  min-height: 80px;
-  margin: 28px auto 0;
-  padding: 15px;
+  width: min(390px, 100%);
+  min-height: 82px;
+  margin: 30px auto 0;
+  padding: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 13px;
-  background: #292622;
-  color: white;
+  background: var(--cafe);
+  color: var(--blanco);
 }
 
 .discount-banner span,
@@ -265,18 +295,18 @@ nav a:hover {
 
 .discount-banner strong {
   font: bold 27px Arial, sans-serif;
-  color: #e6cba9;
+  color: #E8D6C2;
 }
 
-/* =================================
+/* =========================================
    CATÁLOGO
-================================= */
+========================================= */
 
 .catalog {
   width: 100%;
   max-width: 1250px;
   margin: 0 auto;
-  padding: 10px 25px 85px;
+  padding: 10px 25px 90px;
 }
 
 .products {
@@ -286,25 +316,25 @@ nav a:hover {
   align-items: stretch;
 }
 
-/* =================================
-   TARJETAS UNIFORMES
-================================= */
+/* =========================================
+   TARJETAS DE PRODUCTOS
+========================================= */
 
 .product {
   min-width: 0;
-  height: 100%;
   min-height: 490px;
+  height: 100%;
   display: flex;
   flex-direction: column;
-  background: #f5f2ef;
-  border: 1px solid #c9c1ba;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
   text-align: center;
   transition: transform .3s, box-shadow .3s;
 }
 
 .product:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 25px rgba(0, 0, 0, .09);
+  box-shadow: var(--sombra);
 }
 
 /* IMÁGENES */
@@ -314,11 +344,11 @@ nav a:hover {
   width: 100%;
   height: 255px;
   flex-shrink: 0;
-  padding: 18px;
+  padding: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #eeeae6;
+  background: #F1ECE6;
   overflow: hidden;
 }
 
@@ -328,18 +358,23 @@ nav a:hover {
   height: 100%;
   object-fit: contain;
   object-position: center;
+  transition: transform .4s;
+}
+
+.product:hover .photo img {
+  transform: scale(1.04);
 }
 
 /* ETIQUETA DE DESCUENTO */
 
 .product-discount {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 13px;
+  right: 13px;
   padding: 8px 11px;
-  background: #292622;
-  color: white;
-  font: bold 11px Arial, sans-serif;
+  background: var(--cafe);
+  color: var(--blanco);
+  font: bold 10px Arial, sans-serif;
   letter-spacing: 1px;
 }
 
@@ -348,7 +383,7 @@ nav a:hover {
 .info {
   flex: 1;
   min-width: 0;
-  padding: 20px 17px;
+  padding: 21px 17px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -356,7 +391,7 @@ nav a:hover {
 
 .brand {
   min-height: 15px;
-  color: #766b62;
+  color: var(--canela);
   font: 10px Arial, sans-serif;
   letter-spacing: 3px;
   text-transform: uppercase;
@@ -369,35 +404,44 @@ nav a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  color: var(--oscuro);
+  font-size: 21px;
   font-weight: normal;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 /* DISPONIBILIDAD */
 
 .stock {
   margin: 5px 0 14px;
-  color: #555;
-  font: 12px Arial, sans-serif;
+  color: var(--gris);
+  font: 11px Arial, sans-serif;
 }
 
 .stock::before {
   content: "";
   display: inline-block;
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   margin-right: 7px;
   border-radius: 50%;
-  background: #888;
+  background: #AAA;
+}
+
+.stock.disponible {
+  color: var(--verde);
 }
 
 .stock.disponible::before {
-  background: #438653;
+  background: var(--verde);
+}
+
+.stock.agotado {
+  color: var(--rojo);
 }
 
 .stock.agotado::before {
-  background: #b34242;
+  background: var(--rojo);
 }
 
 /* PRECIOS */
@@ -412,31 +456,31 @@ nav a:hover {
 
 .size {
   width: 100%;
-  min-height: 91px;
-  padding: 12px;
+  min-height: 100px;
+  padding: 13px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  border: 1px solid #c9c1ba;
-  background: #eeeae6;
-  font: 13px Arial, sans-serif;
+  border: 1px solid var(--borde);
+  background: #FAF8F5;
+  font: 12px Arial, sans-serif;
 }
 
 .price-old {
-  color: #888;
-  font: 12px Arial, sans-serif;
+  color: #9B938B;
+  font: 11px Arial, sans-serif;
   text-decoration: line-through;
 }
 
 .price {
-  color: #292622;
-  font: bold 23px Arial, sans-serif;
+  color: var(--cafe);
+  font: bold 24px Arial, sans-serif;
 }
 
 .price-note {
-  color: #82766b;
+  color: var(--canela);
   font: 9px Arial, sans-serif;
   letter-spacing: 1px;
 }
@@ -450,8 +494,8 @@ nav a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #242424;
-  color: white;
+  background: var(--cafe);
+  color: var(--blanco);
   text-decoration: none;
   font: 10px Arial, sans-serif;
   letter-spacing: 1.5px;
@@ -459,33 +503,29 @@ nav a:hover {
 }
 
 .buy:hover {
-  background: #746457;
+  background: var(--oscuro);
 }
 
 .buy.deshabilitado {
-  background: #888;
-  opacity: .7;
+  background: #C8C2BC;
+  color: #FFFFFF;
+  opacity: .8;
   pointer-events: none;
 }
 
-/* =================================
+/* =========================================
    CONTACTO
-================================= */
+========================================= */
 
 .contact {
   width: 100%;
-  min-height: 280px;
-  padding: 55px 9%;
+  min-height: 285px;
+  padding: 60px 9%;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 30px;
-  background: linear-gradient(
-    120deg,
-    #d1c9c3,
-    #f1ece8,
-    #c8c0ba
-  );
+  background: #EAE1D7;
 }
 
 .contact-info {
@@ -493,32 +533,36 @@ nav a:hover {
 }
 
 .contact-info > small {
+  color: var(--canela);
   font: 10px Arial, sans-serif;
   letter-spacing: 4px;
 }
 
 .contact h2 {
-  margin: 17px 0;
-  font-size: 36px;
+  margin: 18px 0;
+  color: var(--oscuro);
+  font-size: 34px;
   font-weight: normal;
 }
 
 .contact p {
+  color: var(--gris);
   font-size: 16px;
   font-style: italic;
 }
 
 .contact-discount {
   display: inline-block;
-  margin-top: 18px;
+  margin-top: 20px;
+  color: var(--canela);
   font: 10px Arial, sans-serif;
   letter-spacing: 2px;
 }
 
 .contact-right {
-  min-height: 125px;
+  min-height: 130px;
   padding: 25px;
-  border-left: 1px solid #999;
+  border-left: 1px solid #CDBEAE;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -528,10 +572,9 @@ nav a:hover {
 
 .whatsapp {
   display: inline-block;
-  padding: 17px 27px;
-  border-radius: 35px;
-  background: #242424;
-  color: white;
+  padding: 17px 28px;
+  background: var(--cafe);
+  color: var(--blanco);
   text-decoration: none;
   font: 10px Arial, sans-serif;
   letter-spacing: 2px;
@@ -539,49 +582,53 @@ nav a:hover {
 }
 
 .whatsapp:hover {
-  background: #625b55;
+  background: var(--oscuro);
 }
 
 .contact-right small {
+  color: var(--gris);
   font: 9px Arial, sans-serif;
   letter-spacing: 2px;
+  text-align: center;
 }
 
-/* =================================
+/* =========================================
    PIE DE PÁGINA
-================================= */
+========================================= */
 
 footer {
-  min-height: 95px;
-  padding: 25px;
+  min-height: 105px;
+  padding: 27px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 9px;
-  border-top: 1px solid #c1b9b2;
+  gap: 10px;
+  background: var(--marfil);
+  border-top: 1px solid var(--borde);
   text-align: center;
 }
 
 footer div {
-  font-size: 20px;
-  letter-spacing: 5px;
+  color: var(--oscuro);
+  font-size: 21px;
+  letter-spacing: 6px;
 }
 
 footer small {
+  color: var(--gris);
   font: 9px Arial, sans-serif;
   letter-spacing: 2px;
 }
 
-/* =================================
-   TABLETS
-================================= */
+/* =========================================
+   TABLETAS
+========================================= */
 
 @media (max-width: 900px) {
-
   .hero {
     gap: 20px;
-    padding: 35px 4%;
+    padding: 40px 4%;
   }
 
   .products {
@@ -592,14 +639,16 @@ footer small {
   .contact {
     padding: 45px 5%;
   }
-
 }
 
-/* =================================
+/* =========================================
    CELULARES
-================================= */
+========================================= */
 
 @media (max-width: 600px) {
+  html {
+    scroll-padding-top: 75px;
+  }
 
   .header {
     min-height: 75px;
@@ -617,7 +666,7 @@ footer small {
   }
 
   nav {
-    gap: 12px;
+    gap: 14px;
   }
 
   nav a {
@@ -627,7 +676,7 @@ footer small {
 
   .hero {
     grid-template-columns: 1fr;
-    gap: 15px;
+    gap: 12px;
     padding: 25px 18px 40px;
   }
 
@@ -636,11 +685,11 @@ footer small {
   }
 
   .hero h1 {
-    font-size: 48px;
+    font-size: 47px;
   }
 
   .hero p {
-    font-size: 16px;
+    font-size: 15px;
   }
 
   .hero-text > small {
@@ -648,7 +697,7 @@ footer small {
   }
 
   .heading {
-    padding: 42px 15px 28px;
+    padding: 48px 15px 30px;
   }
 
   .heading h2 {
@@ -657,7 +706,7 @@ footer small {
 
   .heading > p {
     font-size: 9px;
-    letter-spacing: 1.5px;
+    letter-spacing: 1.2px;
   }
 
   .discount-banner {
@@ -675,7 +724,7 @@ footer small {
   }
 
   .catalog {
-    padding: 5px 15px 55px;
+    padding: 5px 15px 60px;
   }
 
   .products {
@@ -694,7 +743,7 @@ footer small {
   }
 
   .product h3 {
-    font-size: 23px;
+    font-size: 22px;
   }
 
   .contact {
@@ -704,22 +753,20 @@ footer small {
   }
 
   .contact h2 {
-    font-size: 31px;
+    font-size: 30px;
   }
 
   .contact-right {
     border-left: none;
-    border-top: 1px solid #999;
+    border-top: 1px solid #CDBEAE;
   }
-
 }
 
-/* =================================
+/* =========================================
    ACCESIBILIDAD
-================================= */
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
@@ -738,5 +785,4 @@ footer small {
     opacity: 1;
     visibility: visible;
   }
-
 }

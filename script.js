@@ -1,10 +1,11 @@
+
 "use strict";
 
 /* =================================
    CONFIGURACIÓN DE TADESHOP
 ================================= */
 
-const TELEFONO = "7221810317";
+const TELEFONO = "7225553562";
 
 const PRECIO_ORIGINAL = 130;
 const DESCUENTO = 30;
@@ -47,35 +48,35 @@ const perfumes = [
     marca: "Armaf",
     nombre: "Odyssey Aqua",
     imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0AV_PPaiyCGoYGRToqDeoFBqGFvFLsdWEIT3zrDNtoK7x2DtRdDT3hAxt&s=10",
-    disponibles: 0
+    disponibles: 17
   },
 
   {
     marca: "Le Male",
     nombre: "Jean Paul Gaultier Le Male Elixir",
     imagen: "https://www.perfumecenter.com.mx/cdn/shop/files/8435415102353_4.jpg?v=1792565081",
-    disponibles: 10
+    disponibles: 0
   },
 
   {
     marca: "Armaf",
     nombre: "Armaf Club de Nuit Intense Man",
     imagen: "https://azaharlenceria.com/files/product_images/2026/07/20/CDN%20INTENSE-1.png",
-    disponibles: 10
+    disponibles: 0
   },
 
   {
     marca: "Lattafa",
     nombre: "Lattafa Rave Pink Women",
     imagen: "https://static2.sabinacdn.com/154414/lattafa-rave-now-for-women-eau-de-parfum.jpg",
-    disponibles: 10
+    disponibles: 0
   },
 
   {
     marca: "Rasasi",
     nombre: "hawas malibu",
     imagen: "https://m.media-amazon.com/images/I/717l45UEDqL.jpg",
-    disponibles: 10
+    disponibles: 0
   }
 
 ];
@@ -102,7 +103,6 @@ function crearEnlace(nombrePerfume) {
 function crearTarjeta(perfume) {
 
   const tarjeta = document.createElement("article");
-
   tarjeta.className = "product";
 
   const foto = document.createElement("div");
@@ -140,11 +140,9 @@ function crearTarjeta(perfume) {
   stock.className = "stock";
 
   const sizes = document.createElement("div");
-
   sizes.className = "sizes";
 
   const size = document.createElement("div");
-
   size.className = "size";
 
   const presentacion = document.createElement("span");
@@ -154,14 +152,12 @@ function crearTarjeta(perfume) {
   const precioAnterior = document.createElement("span");
 
   precioAnterior.className = "price-old";
-  precioAnterior.textContent =
-    `$${PRECIO_ORIGINAL} MXN`;
+  precioAnterior.textContent = `$${PRECIO_ORIGINAL} MXN`;
 
   const precioFinal = document.createElement("span");
 
   precioFinal.className = "price";
-  precioFinal.textContent =
-    `$${PRECIO_FINAL} MXN`;
+  precioFinal.textContent = `$${PRECIO_FINAL} MXN`;
 
   const nota = document.createElement("span");
 
@@ -178,7 +174,6 @@ function crearTarjeta(perfume) {
   const compra = document.createElement("a");
 
   compra.className = "buy";
-
   compra.textContent = "WHATSAPP · COMPRAR";
 
   sizes.append(size, compra);
@@ -204,6 +199,10 @@ function crearTarjeta(perfume) {
     compra.href = crearEnlace(perfume.nombre);
     compra.target = "_blank";
     compra.rel = "noopener noreferrer";
+    compra.setAttribute(
+      "aria-label",
+      `Comprar ${perfume.nombre} por WhatsApp`
+    );
 
   } else {
 
@@ -248,10 +247,11 @@ const contacto = document.getElementById("contactoWhats");
 
 if (contacto) {
 
-  contacto.href = crearEnlace("la colección completa TADESHOP");
+  contacto.href = crearEnlace(
+    "la colección completa TADESHOP"
+  );
 
   contacto.target = "_blank";
-
   contacto.rel = "noopener noreferrer";
 
 }
