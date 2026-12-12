@@ -5,8 +5,11 @@
    CONFIGURACIÓN DE TADESHOP
 ================================= */
 
-const TELEFONO = "7225553562";
+// NÚMEROS DE WHATSAPP
+const TELEFONO_GENERAL = "527221810317";
+const TELEFONO_ODYSSEY_AQUA = "527225553562";
 
+// PRECIOS
 const PRECIO_ORIGINAL = 130;
 const DESCUENTO = 30;
 
@@ -87,12 +90,17 @@ const perfumes = [
 
 function crearEnlace(nombrePerfume) {
 
+  // Odyssey Aqua utiliza un número diferente
+  const telefono = nombrePerfume === "Odyssey Aqua"
+    ? TELEFONO_ODYSSEY_AQUA
+    : TELEFONO_GENERAL;
+
   const mensaje =
     `Hola, me interesa el perfume ${nombrePerfume} ` +
     `en presentación de 5 ml con el descuento del ${DESCUENTO}%. ` +
     `¿Podría darme información para realizar mi pedido?`;
 
-  return `https://wa.me/${TELEFONO}?text=${encodeURIComponent(mensaje)}`;
+  return `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
 
 }
 
@@ -199,6 +207,7 @@ function crearTarjeta(perfume) {
     compra.href = crearEnlace(perfume.nombre);
     compra.target = "_blank";
     compra.rel = "noopener noreferrer";
+
     compra.setAttribute(
       "aria-label",
       `Comprar ${perfume.nombre} por WhatsApp`
