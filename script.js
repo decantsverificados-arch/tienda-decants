@@ -58,7 +58,8 @@ const perfumes = [
     marca: "Le Male",
     nombre: "Jean Paul Gaultier Le Male Elixir",
     imagen: "https://www.perfumecenter.com.mx/cdn/shop/files/8435415102353_4.jpg?v=1792565081",
-    disponibles: 14
+    disponibles: 14,
+    precioEspecial: 135
   },
 
   {
@@ -165,19 +166,33 @@ function crearTarjeta(perfume) {
   const precioFinal = document.createElement("span");
 
   precioFinal.className = "price";
-  precioFinal.textContent = `$${PRECIO_FINAL} MXN`;
+
+  // PRECIO ESPECIAL PARA JEAN PAUL GAULTIER
+  const precioProducto = perfume.precioEspecial ?? PRECIO_FINAL;
+
+  precioFinal.textContent = `$${precioProducto} MXN`;
 
   const nota = document.createElement("span");
 
   nota.className = "price-note";
+
   nota.textContent = `PRECIO CON ${DESCUENTO}% DE DESCUENTO`;
 
-  size.append(
-    presentacion,
-    precioAnterior,
-    precioFinal,
-    nota
-  );
+  // No mostrar un precio anterior engañoso para el precio especial
+  if (perfume.precioEspecial) {
+    size.append(
+      presentacion,
+      precioFinal,
+      nota
+    );
+  } else {
+    size.append(
+      presentacion,
+      precioAnterior,
+      precioFinal,
+      nota
+    );
+  }
 
   const compra = document.createElement("a");
 

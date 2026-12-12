@@ -626,6 +626,7 @@ footer small {
 ========================================= */
 
 @media (max-width: 900px) {
+
   .hero {
     gap: 20px;
     padding: 40px 4%;
@@ -639,6 +640,7 @@ footer small {
   .contact {
     padding: 45px 5%;
   }
+
 }
 
 /* =========================================
@@ -646,6 +648,7 @@ footer small {
 ========================================= */
 
 @media (max-width: 600px) {
+
   html {
     scroll-padding-top: 75px;
   }
@@ -760,6 +763,7 @@ footer small {
     border-left: none;
     border-top: 1px solid #CDBEAE;
   }
+
 }
 
 /* =========================================
@@ -767,6 +771,7 @@ footer small {
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -785,4 +790,5 @@ footer small {
     opacity: 1;
     visibility: visible;
   }
+
 }
