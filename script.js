@@ -55,7 +55,7 @@ const perfumes = [
     marca: "Le Male",
     nombre: "Jean Paul Gaultier Le Male Elixir",
     imagen: "https://www.perfumecenter.com.mx/cdn/shop/files/8435415102353_4.jpg?v=1792565081",
-    disponibles: 0
+    disponibles: 14
   },
 
   {
@@ -69,14 +69,14 @@ const perfumes = [
     marca: "Lattafa",
     nombre: "Lattafa Rave Pink Women",
     imagen: "https://static2.sabinacdn.com/154414/lattafa-rave-now-for-women-eau-de-parfum.jpg",
-    disponibles: 0
+    disponibles: 15
   },
 
   {
     marca: "Rasasi",
     nombre: "hawas malibu",
     imagen: "https://m.media-amazon.com/images/I/717l45UEDqL.jpg",
-    disponibles: 0
+    disponibles: 15
   }
 
 ];
